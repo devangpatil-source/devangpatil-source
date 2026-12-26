@@ -36,7 +36,7 @@ I'm passionate about building practical technology solutions and exploring softw
 ## 📫 Connect With Me
 
 - Email: devangpatil84217@gmail.com
-- LinkedIn:linkedin.com/in/devang-patil-5ba8b7458
+- LinkedIn:  linkedin.com/in/devang-patil-5ba8b7458
 ---
 
 *Always learning, building, and improving.*
